@@ -39,6 +39,4 @@ sudo ./rules.sh
 ## Лицензия
 ```text
 MIT License
-
-Copyright (c) 2026 Arskain
 ```

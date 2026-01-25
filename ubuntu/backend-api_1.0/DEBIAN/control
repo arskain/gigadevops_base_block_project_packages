@@ -1,0 +1,8 @@
+Package: backend-api
+Version: 1.0
+Section: base
+Priority: optional
+Architecture: amd64
+Maintainer: arskain
+Depends: postgresql
+Description: Backend API service for user data
